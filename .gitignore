@@ -26,3 +26,7 @@ application-secret.properties
 # Operating system
 Thumbs.db
 .DS_Store
+
+# Cloud database migration files
+database/cloud_schema.sql
+database/cloud_seed_data.sql

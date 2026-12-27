@@ -1,0 +1,16 @@
+.git
+.vscode
+.idea
+**/.venv
+**/__pycache__
+**/target
+**/.env
+**/.env.*
+**/application-local.properties
+**/application-secret.properties
+matching-engine/
+database/
+data/
+tests/
+outputs/
+*.log
