@@ -1,0 +1,201 @@
+record_id,owner_id,owner_name,father_name,village,difference_type
+LR001,OWN001,K. Venkata Rao,Rama Rao,Sample Village A,Original
+LR002,OWN001,Venkata Rao K,Rama Rao,Sample Village A,Word order
+LR003,OWN001,K. Venkat Rao,Rama Rao,Sample Village A,Spelling
+LR004,OWN001,Venkata Rao,Rama Rao,Sample Village A,Initials
+LR005,OWN002,K. Srinivasa Rao,Krishna Rao,Sample Village B,Original
+LR006,OWN002,Srinivasa Rao K,Krishna Rao,Sample Village B,Word order
+LR007,OWN002,K. Srinivas Rao,Krishna Rao,Sample Village B,Spelling
+LR008,OWN002,Srinivasa Rao,Krishna Rao,Sample Village B,Initials
+LR009,OWN003,K. Krishna Reddy,Subba Rao,Sample Village B,Original
+LR010,OWN003,Krishna Reddy K,Subba Rao,Sample Village B,Word order
+LR011,OWN003,K. Krishn Reddy,Subba Rao,Sample Village B,Spelling
+LR012,OWN003,Krishna Reddy,Subba Rao,Sample Village B,Initials
+LR013,OWN004,K. Rama Krishna,Rama Rao,Sample Village E,Original
+LR014,OWN004,Rama Krishna K,Rama Rao,Sample Village E,Word order
+LR015,OWN004,K. Ramakrishna,Rama Rao,Sample Village E,Spelling
+LR016,OWN004,Rama Krishna,Rama Rao,Sample Village E,Initials
+LR017,OWN005,K. Narayana Rao,Rama Rao,Sample Village E,Original
+LR018,OWN005,Narayana Rao K,Rama Rao,Sample Village E,Word order
+LR019,OWN005,K. Narayan Rao,Rama Rao,Sample Village E,Spelling
+LR020,OWN005,Narayana Rao,Rama Rao,Sample Village E,Initials
+LR021,OWN006,K. Subba Rao,Narayana Rao,Sample Village A,Original
+LR022,OWN006,Subba Rao K,Narayana Rao,Sample Village A,Word order
+LR023,OWN006,K. Subbarao,Narayana Rao,Sample Village A,Spelling
+LR024,OWN006,Subba Rao,Narayana Rao,Sample Village A,Initials
+LR025,OWN007,K. Lakshmi Narayana,Rama Rao,Sample Village A,Original
+LR026,OWN007,Lakshmi Narayana K,Rama Rao,Sample Village A,Word order
+LR027,OWN007,K. Laxmi Narayana,Rama Rao,Sample Village A,Spelling
+LR028,OWN007,Lakshmi Narayana,Rama Rao,Sample Village A,Initials
+LR029,OWN008,K. Satya Narayana,Subba Rao,Sample Village B,Original
+LR030,OWN008,Satya Narayana K,Subba Rao,Sample Village B,Word order
+LR031,OWN008,K. Satyanarayana,Subba Rao,Sample Village B,Spelling
+LR032,OWN008,Satya Narayana,Subba Rao,Sample Village B,Initials
+LR033,OWN009,K. Siva Kumar,Venkata Rao,Sample Village E,Original
+LR034,OWN009,Siva Kumar K,Venkata Rao,Sample Village E,Word order
+LR035,OWN009,K. Shiva Kumar,Venkata Rao,Sample Village E,Spelling
+LR036,OWN009,Siva Kumar,Venkata Rao,Sample Village E,Initials
+LR037,OWN010,K. Ravi Kumar,Rama Rao,Sample Village E,Original
+LR038,OWN010,Ravi Kumar K,Rama Rao,Sample Village E,Word order
+LR039,OWN010,K. Ravikumar,Rama Rao,Sample Village E,Spelling
+LR040,OWN010,Ravi Kumar,Rama Rao,Sample Village E,Initials
+LR041,OWN011,B. Venkata Rao,Subba Rao,Sample Village E,Original
+LR042,OWN011,Venkata Rao B,Subba Rao,Sample Village E,Word order
+LR043,OWN011,B. Venkat Rao,Subba Rao,Sample Village E,Spelling
+LR044,OWN011,Venkata Rao,Subba Rao,Sample Village E,Initials
+LR045,OWN012,B. Srinivasa Rao,Narayana Rao,Sample Village B,Original
+LR046,OWN012,Srinivasa Rao B,Narayana Rao,Sample Village B,Word order
+LR047,OWN012,B. Srinivas Rao,Narayana Rao,Sample Village B,Spelling
+LR048,OWN012,Srinivasa Rao,Narayana Rao,Sample Village B,Initials
+LR049,OWN013,B. Krishna Reddy,Narayana Rao,Sample Village E,Original
+LR050,OWN013,Krishna Reddy B,Narayana Rao,Sample Village E,Word order
+LR051,OWN013,B. Krishn Reddy,Narayana Rao,Sample Village E,Spelling
+LR052,OWN013,Krishna Reddy,Narayana Rao,Sample Village E,Initials
+LR053,OWN014,B. Rama Krishna,Krishna Rao,Sample Village A,Original
+LR054,OWN014,Rama Krishna B,Krishna Rao,Sample Village A,Word order
+LR055,OWN014,B. Ramakrishna,Krishna Rao,Sample Village A,Spelling
+LR056,OWN014,Rama Krishna,Krishna Rao,Sample Village A,Initials
+LR057,OWN015,B. Narayana Rao,Subba Rao,Sample Village D,Original
+LR058,OWN015,Narayana Rao B,Subba Rao,Sample Village D,Word order
+LR059,OWN015,B. Narayan Rao,Subba Rao,Sample Village D,Spelling
+LR060,OWN015,Narayana Rao,Subba Rao,Sample Village D,Initials
+LR061,OWN016,B. Subba Rao,Krishna Rao,Sample Village C,Original
+LR062,OWN016,Subba Rao B,Krishna Rao,Sample Village C,Word order
+LR063,OWN016,B. Subbarao,Krishna Rao,Sample Village C,Spelling
+LR064,OWN016,Subba Rao,Krishna Rao,Sample Village C,Initials
+LR065,OWN017,B. Lakshmi Narayana,Subba Rao,Sample Village B,Original
+LR066,OWN017,Lakshmi Narayana B,Subba Rao,Sample Village B,Word order
+LR067,OWN017,B. Laxmi Narayana,Subba Rao,Sample Village B,Spelling
+LR068,OWN017,Lakshmi Narayana,Subba Rao,Sample Village B,Initials
+LR069,OWN018,B. Satya Narayana,Krishna Rao,Sample Village A,Original
+LR070,OWN018,Satya Narayana B,Krishna Rao,Sample Village A,Word order
+LR071,OWN018,B. Satyanarayana,Krishna Rao,Sample Village A,Spelling
+LR072,OWN018,Satya Narayana,Krishna Rao,Sample Village A,Initials
+LR073,OWN019,B. Siva Kumar,Rama Rao,Sample Village D,Original
+LR074,OWN019,Siva Kumar B,Rama Rao,Sample Village D,Word order
+LR075,OWN019,B. Shiva Kumar,Rama Rao,Sample Village D,Spelling
+LR076,OWN019,Siva Kumar,Rama Rao,Sample Village D,Initials
+LR077,OWN020,B. Ravi Kumar,Rama Rao,Sample Village C,Original
+LR078,OWN020,Ravi Kumar B,Rama Rao,Sample Village C,Word order
+LR079,OWN020,B. Ravikumar,Rama Rao,Sample Village C,Spelling
+LR080,OWN020,Ravi Kumar,Rama Rao,Sample Village C,Initials
+LR081,OWN021,P. Venkata Rao,Krishna Rao,Sample Village E,Original
+LR082,OWN021,Venkata Rao P,Krishna Rao,Sample Village E,Word order
+LR083,OWN021,P. Venkat Rao,Krishna Rao,Sample Village E,Spelling
+LR084,OWN021,Venkata Rao,Krishna Rao,Sample Village E,Initials
+LR085,OWN022,P. Srinivasa Rao,Krishna Rao,Sample Village A,Original
+LR086,OWN022,Srinivasa Rao P,Krishna Rao,Sample Village A,Word order
+LR087,OWN022,P. Srinivas Rao,Krishna Rao,Sample Village A,Spelling
+LR088,OWN022,Srinivasa Rao,Krishna Rao,Sample Village A,Initials
+LR089,OWN023,P. Krishna Reddy,Narayana Rao,Sample Village E,Original
+LR090,OWN023,Krishna Reddy P,Narayana Rao,Sample Village E,Word order
+LR091,OWN023,P. Krishn Reddy,Narayana Rao,Sample Village E,Spelling
+LR092,OWN023,Krishna Reddy,Narayana Rao,Sample Village E,Initials
+LR093,OWN024,P. Rama Krishna,Rama Rao,Sample Village D,Original
+LR094,OWN024,Rama Krishna P,Rama Rao,Sample Village D,Word order
+LR095,OWN024,P. Ramakrishna,Rama Rao,Sample Village D,Spelling
+LR096,OWN024,Rama Krishna,Rama Rao,Sample Village D,Initials
+LR097,OWN025,P. Narayana Rao,Rama Rao,Sample Village E,Original
+LR098,OWN025,Narayana Rao P,Rama Rao,Sample Village E,Word order
+LR099,OWN025,P. Narayan Rao,Rama Rao,Sample Village E,Spelling
+LR100,OWN025,Narayana Rao,Rama Rao,Sample Village E,Initials
+LR101,OWN026,P. Subba Rao,Krishna Rao,Sample Village E,Original
+LR102,OWN026,Subba Rao P,Krishna Rao,Sample Village E,Word order
+LR103,OWN026,P. Subbarao,Krishna Rao,Sample Village E,Spelling
+LR104,OWN026,Subba Rao,Krishna Rao,Sample Village E,Initials
+LR105,OWN027,P. Lakshmi Narayana,Krishna Rao,Sample Village E,Original
+LR106,OWN027,Lakshmi Narayana P,Krishna Rao,Sample Village E,Word order
+LR107,OWN027,P. Laxmi Narayana,Krishna Rao,Sample Village E,Spelling
+LR108,OWN027,Lakshmi Narayana,Krishna Rao,Sample Village E,Initials
+LR109,OWN028,P. Satya Narayana,Subba Rao,Sample Village A,Original
+LR110,OWN028,Satya Narayana P,Subba Rao,Sample Village A,Word order
+LR111,OWN028,P. Satyanarayana,Subba Rao,Sample Village A,Spelling
+LR112,OWN028,Satya Narayana,Subba Rao,Sample Village A,Initials
+LR113,OWN029,P. Siva Kumar,Rama Rao,Sample Village B,Original
+LR114,OWN029,Siva Kumar P,Rama Rao,Sample Village B,Word order
+LR115,OWN029,P. Shiva Kumar,Rama Rao,Sample Village B,Spelling
+LR116,OWN029,Siva Kumar,Rama Rao,Sample Village B,Initials
+LR117,OWN030,P. Ravi Kumar,Krishna Rao,Sample Village A,Original
+LR118,OWN030,Ravi Kumar P,Krishna Rao,Sample Village A,Word order
+LR119,OWN030,P. Ravikumar,Krishna Rao,Sample Village A,Spelling
+LR120,OWN030,Ravi Kumar,Krishna Rao,Sample Village A,Initials
+LR121,OWN031,M. Venkata Rao,Subba Rao,Sample Village A,Original
+LR122,OWN031,Venkata Rao M,Subba Rao,Sample Village A,Word order
+LR123,OWN031,M. Venkat Rao,Subba Rao,Sample Village A,Spelling
+LR124,OWN031,Venkata Rao,Subba Rao,Sample Village A,Initials
+LR125,OWN032,M. Srinivasa Rao,Narayana Rao,Sample Village C,Original
+LR126,OWN032,Srinivasa Rao M,Narayana Rao,Sample Village C,Word order
+LR127,OWN032,M. Srinivas Rao,Narayana Rao,Sample Village C,Spelling
+LR128,OWN032,Srinivasa Rao,Narayana Rao,Sample Village C,Initials
+LR129,OWN033,M. Krishna Reddy,Narayana Rao,Sample Village C,Original
+LR130,OWN033,Krishna Reddy M,Narayana Rao,Sample Village C,Word order
+LR131,OWN033,M. Krishn Reddy,Narayana Rao,Sample Village C,Spelling
+LR132,OWN033,Krishna Reddy,Narayana Rao,Sample Village C,Initials
+LR133,OWN034,M. Rama Krishna,Subba Rao,Sample Village C,Original
+LR134,OWN034,Rama Krishna M,Subba Rao,Sample Village C,Word order
+LR135,OWN034,M. Ramakrishna,Subba Rao,Sample Village C,Spelling
+LR136,OWN034,Rama Krishna,Subba Rao,Sample Village C,Initials
+LR137,OWN035,M. Narayana Rao,Krishna Rao,Sample Village B,Original
+LR138,OWN035,Narayana Rao M,Krishna Rao,Sample Village B,Word order
+LR139,OWN035,M. Narayan Rao,Krishna Rao,Sample Village B,Spelling
+LR140,OWN035,Narayana Rao,Krishna Rao,Sample Village B,Initials
+LR141,OWN036,M. Subba Rao,Krishna Rao,Sample Village A,Original
+LR142,OWN036,Subba Rao M,Krishna Rao,Sample Village A,Word order
+LR143,OWN036,M. Subbarao,Krishna Rao,Sample Village A,Spelling
+LR144,OWN036,Subba Rao,Krishna Rao,Sample Village A,Initials
+LR145,OWN037,M. Lakshmi Narayana,Venkata Rao,Sample Village B,Original
+LR146,OWN037,Lakshmi Narayana M,Venkata Rao,Sample Village B,Word order
+LR147,OWN037,M. Laxmi Narayana,Venkata Rao,Sample Village B,Spelling
+LR148,OWN037,Lakshmi Narayana,Venkata Rao,Sample Village B,Initials
+LR149,OWN038,M. Satya Narayana,Venkata Rao,Sample Village B,Original
+LR150,OWN038,Satya Narayana M,Venkata Rao,Sample Village B,Word order
+LR151,OWN038,M. Satyanarayana,Venkata Rao,Sample Village B,Spelling
+LR152,OWN038,Satya Narayana,Venkata Rao,Sample Village B,Initials
+LR153,OWN039,M. Siva Kumar,Subba Rao,Sample Village D,Original
+LR154,OWN039,Siva Kumar M,Subba Rao,Sample Village D,Word order
+LR155,OWN039,M. Shiva Kumar,Subba Rao,Sample Village D,Spelling
+LR156,OWN039,Siva Kumar,Subba Rao,Sample Village D,Initials
+LR157,OWN040,M. Ravi Kumar,Narayana Rao,Sample Village C,Original
+LR158,OWN040,Ravi Kumar M,Narayana Rao,Sample Village C,Word order
+LR159,OWN040,M. Ravikumar,Narayana Rao,Sample Village C,Spelling
+LR160,OWN040,Ravi Kumar,Narayana Rao,Sample Village C,Initials
+LR161,OWN041,G. Venkata Rao,Venkata Rao,Sample Village B,Original
+LR162,OWN041,Venkata Rao G,Venkata Rao,Sample Village B,Word order
+LR163,OWN041,G. Venkat Rao,Venkata Rao,Sample Village B,Spelling
+LR164,OWN041,Venkata Rao,Venkata Rao,Sample Village B,Initials
+LR165,OWN042,G. Srinivasa Rao,Krishna Rao,Sample Village A,Original
+LR166,OWN042,Srinivasa Rao G,Krishna Rao,Sample Village A,Word order
+LR167,OWN042,G. Srinivas Rao,Krishna Rao,Sample Village A,Spelling
+LR168,OWN042,Srinivasa Rao,Krishna Rao,Sample Village A,Initials
+LR169,OWN043,G. Krishna Reddy,Subba Rao,Sample Village A,Original
+LR170,OWN043,Krishna Reddy G,Subba Rao,Sample Village A,Word order
+LR171,OWN043,G. Krishn Reddy,Subba Rao,Sample Village A,Spelling
+LR172,OWN043,Krishna Reddy,Subba Rao,Sample Village A,Initials
+LR173,OWN044,G. Rama Krishna,Krishna Rao,Sample Village D,Original
+LR174,OWN044,Rama Krishna G,Krishna Rao,Sample Village D,Word order
+LR175,OWN044,G. Ramakrishna,Krishna Rao,Sample Village D,Spelling
+LR176,OWN044,Rama Krishna,Krishna Rao,Sample Village D,Initials
+LR177,OWN045,G. Narayana Rao,Krishna Rao,Sample Village A,Original
+LR178,OWN045,Narayana Rao G,Krishna Rao,Sample Village A,Word order
+LR179,OWN045,G. Narayan Rao,Krishna Rao,Sample Village A,Spelling
+LR180,OWN045,Narayana Rao,Krishna Rao,Sample Village A,Initials
+LR181,OWN046,G. Subba Rao,Subba Rao,Sample Village E,Original
+LR182,OWN046,Subba Rao G,Subba Rao,Sample Village E,Word order
+LR183,OWN046,G. Subbarao,Subba Rao,Sample Village E,Spelling
+LR184,OWN046,Subba Rao,Subba Rao,Sample Village E,Initials
+LR185,OWN047,G. Lakshmi Narayana,Krishna Rao,Sample Village B,Original
+LR186,OWN047,Lakshmi Narayana G,Krishna Rao,Sample Village B,Word order
+LR187,OWN047,G. Laxmi Narayana,Krishna Rao,Sample Village B,Spelling
+LR188,OWN047,Lakshmi Narayana,Krishna Rao,Sample Village B,Initials
+LR189,OWN048,G. Satya Narayana,Narayana Rao,Sample Village D,Original
+LR190,OWN048,Satya Narayana G,Narayana Rao,Sample Village D,Word order
+LR191,OWN048,G. Satyanarayana,Narayana Rao,Sample Village D,Spelling
+LR192,OWN048,Satya Narayana,Narayana Rao,Sample Village D,Initials
+LR193,OWN049,G. Siva Kumar,Narayana Rao,Sample Village B,Original
+LR194,OWN049,Siva Kumar G,Narayana Rao,Sample Village B,Word order
+LR195,OWN049,G. Shiva Kumar,Narayana Rao,Sample Village B,Spelling
+LR196,OWN049,Siva Kumar,Narayana Rao,Sample Village B,Initials
+LR197,OWN050,G. Ravi Kumar,Krishna Rao,Sample Village B,Original
+LR198,OWN050,Ravi Kumar G,Krishna Rao,Sample Village B,Word order
+LR199,OWN050,G. Ravikumar,Krishna Rao,Sample Village B,Spelling
+LR200,OWN050,Ravi Kumar,Krishna Rao,Sample Village B,Initials

@@ -1,0 +1,201 @@
+record_id_1,name_1,father_1,village_1,record_id_2,name_2,father_2,village_2,actual_match
+LR127,M. Srinivas Rao,Narayana Rao,Sample Village C,LR128,Srinivasa Rao,Narayana Rao,Sample Village C,1
+LR061,B. Subba Rao,Krishna Rao,Sample Village C,LR063,B. Subbarao,Krishna Rao,Sample Village C,1
+LR076,Siva Kumar,Rama Rao,Sample Village D,LR196,Siva Kumar,Narayana Rao,Sample Village B,0
+LR128,Srinivasa Rao,Narayana Rao,Sample Village C,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,0
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR072,Satya Narayana,Krishna Rao,Sample Village A,0
+LR038,Ravi Kumar K,Rama Rao,Sample Village E,LR039,K. Ravikumar,Rama Rao,Sample Village E,1
+LR117,P. Ravi Kumar,Krishna Rao,Sample Village A,LR120,Ravi Kumar,Krishna Rao,Sample Village A,1
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR041,B. Venkata Rao,Subba Rao,Sample Village E,0
+LR073,B. Siva Kumar,Rama Rao,Sample Village D,LR074,Siva Kumar B,Rama Rao,Sample Village D,1
+LR037,K. Ravi Kumar,Rama Rao,Sample Village E,LR038,Ravi Kumar K,Rama Rao,Sample Village E,1
+LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,1
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR055,B. Ramakrishna,Krishna Rao,Sample Village A,1
+LR020,Narayana Rao,Rama Rao,Sample Village E,LR060,Narayana Rao,Subba Rao,Sample Village D,0
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR056,Rama Krishna,Krishna Rao,Sample Village A,1
+LR080,Ravi Kumar,Rama Rao,Sample Village C,LR200,Ravi Kumar,Krishna Rao,Sample Village B,0
+LR038,Ravi Kumar K,Rama Rao,Sample Village E,LR040,Ravi Kumar,Rama Rao,Sample Village E,1
+LR173,G. Rama Krishna,Krishna Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,1
+LR046,Srinivasa Rao B,Narayana Rao,Sample Village B,LR048,Srinivasa Rao,Narayana Rao,Sample Village B,1
+LR110,Satya Narayana P,Subba Rao,Sample Village A,LR112,Satya Narayana,Subba Rao,Sample Village A,1
+LR034,Siva Kumar K,Venkata Rao,Sample Village E,LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,1
+LR090,Krishna Reddy P,Narayana Rao,Sample Village E,LR091,P. Krishn Reddy,Narayana Rao,Sample Village E,1
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR012,Krishna Reddy,Subba Rao,Sample Village B,1
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR112,Satya Narayana,Subba Rao,Sample Village A,0
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR079,B. Ravikumar,Rama Rao,Sample Village C,0
+LR149,M. Satya Narayana,Venkata Rao,Sample Village B,LR152,Satya Narayana,Venkata Rao,Sample Village B,1
+LR028,Lakshmi Narayana,Rama Rao,Sample Village A,LR147,M. Laxmi Narayana,Venkata Rao,Sample Village B,0
+LR020,Narayana Rao,Rama Rao,Sample Village E,LR037,K. Ravi Kumar,Rama Rao,Sample Village E,0
+LR003,K. Venkat Rao,Rama Rao,Sample Village A,LR004,Venkata Rao,Rama Rao,Sample Village A,1
+LR194,Siva Kumar G,Narayana Rao,Sample Village B,LR196,Siva Kumar,Narayana Rao,Sample Village B,1
+LR079,B. Ravikumar,Rama Rao,Sample Village C,LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,0
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR153,M. Siva Kumar,Subba Rao,Sample Village D,0
+LR076,Siva Kumar,Rama Rao,Sample Village D,LR156,Siva Kumar,Subba Rao,Sample Village D,0
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR056,Rama Krishna,Krishna Rao,Sample Village A,0
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR025,K. Lakshmi Narayana,Rama Rao,Sample Village A,0
+LR112,Satya Narayana,Subba Rao,Sample Village A,LR192,Satya Narayana,Narayana Rao,Sample Village D,0
+LR012,Krishna Reddy,Subba Rao,Sample Village B,LR052,Krishna Reddy,Narayana Rao,Sample Village E,0
+LR074,Siva Kumar B,Rama Rao,Sample Village D,LR076,Siva Kumar,Rama Rao,Sample Village D,1
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR002,Venkata Rao K,Rama Rao,Sample Village A,1
+LR069,B. Satya Narayana,Krishna Rao,Sample Village A,LR070,Satya Narayana B,Krishna Rao,Sample Village A,1
+LR013,K. Rama Krishna,Rama Rao,Sample Village E,LR016,Rama Krishna,Rama Rao,Sample Village E,1
+LR167,G. Srinivas Rao,Krishna Rao,Sample Village A,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,1
+LR028,Lakshmi Narayana,Rama Rao,Sample Village A,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0
+LR067,B. Laxmi Narayana,Subba Rao,Sample Village B,LR068,Lakshmi Narayana,Subba Rao,Sample Village B,1
+LR158,Ravi Kumar M,Narayana Rao,Sample Village C,LR159,M. Ravikumar,Narayana Rao,Sample Village C,1
+LR134,Rama Krishna M,Subba Rao,Sample Village C,LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,0
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR012,Krishna Reddy,Subba Rao,Sample Village B,1
+LR136,Rama Krishna,Subba Rao,Sample Village C,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0
+LR181,G. Subba Rao,Subba Rao,Sample Village E,LR182,Subba Rao G,Subba Rao,Sample Village E,1
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR162,Venkata Rao G,Venkata Rao,Sample Village B,0
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR014,Rama Krishna K,Rama Rao,Sample Village E,0
+LR003,K. Venkat Rao,Rama Rao,Sample Village A,LR096,Rama Krishna,Rama Rao,Sample Village D,0
+LR016,Rama Krishna,Rama Rao,Sample Village E,LR176,Rama Krishna,Krishna Rao,Sample Village D,0
+LR109,P. Satya Narayana,Subba Rao,Sample Village A,LR143,M. Subbarao,Krishna Rao,Sample Village A,0
+LR102,Subba Rao P,Krishna Rao,Sample Village E,LR198,Ravi Kumar G,Krishna Rao,Sample Village B,0
+LR157,M. Ravi Kumar,Narayana Rao,Sample Village C,LR159,M. Ravikumar,Narayana Rao,Sample Village C,1
+LR041,B. Venkata Rao,Subba Rao,Sample Village E,LR098,Narayana Rao P,Rama Rao,Sample Village E,0
+LR179,G. Narayan Rao,Krishna Rao,Sample Village A,LR180,Narayana Rao,Krishna Rao,Sample Village A,1
+LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,0
+LR095,P. Ramakrishna,Rama Rao,Sample Village D,LR105,P. Lakshmi Narayana,Krishna Rao,Sample Village E,0
+LR061,B. Subba Rao,Krishna Rao,Sample Village C,LR064,Subba Rao,Krishna Rao,Sample Village C,1
+LR121,M. Venkata Rao,Subba Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,1
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR018,Narayana Rao K,Rama Rao,Sample Village E,1
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR128,Srinivasa Rao,Narayana Rao,Sample Village C,0
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR090,Krishna Reddy P,Narayana Rao,Sample Village E,0
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR115,P. Shiva Kumar,Rama Rao,Sample Village B,1
+LR157,M. Ravi Kumar,Narayana Rao,Sample Village C,LR160,Ravi Kumar,Narayana Rao,Sample Village C,1
+LR029,K. Satya Narayana,Subba Rao,Sample Village B,LR030,Satya Narayana K,Subba Rao,Sample Village B,1
+LR107,P. Laxmi Narayana,Krishna Rao,Sample Village E,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,0
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,0
+LR045,B. Srinivasa Rao,Narayana Rao,Sample Village B,LR047,B. Srinivas Rao,Narayana Rao,Sample Village B,1
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR152,Satya Narayana,Venkata Rao,Sample Village B,0
+LR012,Krishna Reddy,Subba Rao,Sample Village B,LR092,Krishna Reddy,Narayana Rao,Sample Village E,0
+LR182,Subba Rao G,Subba Rao,Sample Village E,LR183,G. Subbarao,Subba Rao,Sample Village E,1
+LR089,P. Krishna Reddy,Narayana Rao,Sample Village E,LR092,Krishna Reddy,Narayana Rao,Sample Village E,1
+LR113,P. Siva Kumar,Rama Rao,Sample Village B,LR114,Siva Kumar P,Rama Rao,Sample Village B,1
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR088,Srinivasa Rao,Krishna Rao,Sample Village A,1
+LR084,Venkata Rao,Krishna Rao,Sample Village E,LR124,Venkata Rao,Subba Rao,Sample Village A,0
+LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,0
+LR004,Venkata Rao,Rama Rao,Sample Village A,LR044,Venkata Rao,Subba Rao,Sample Village E,0
+LR034,Siva Kumar K,Venkata Rao,Sample Village E,LR093,P. Rama Krishna,Rama Rao,Sample Village D,0
+LR140,Narayana Rao,Krishna Rao,Sample Village B,LR141,M. Subba Rao,Krishna Rao,Sample Village A,0
+LR103,P. Subbarao,Krishna Rao,Sample Village E,LR104,Subba Rao,Krishna Rao,Sample Village E,1
+LR037,K. Ravi Kumar,Rama Rao,Sample Village E,LR040,Ravi Kumar,Rama Rao,Sample Village E,1
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR056,Rama Krishna,Krishna Rao,Sample Village A,1
+LR144,Subba Rao,Krishna Rao,Sample Village A,LR186,Lakshmi Narayana G,Krishna Rao,Sample Village B,0
+LR093,P. Rama Krishna,Rama Rao,Sample Village D,LR094,Rama Krishna P,Rama Rao,Sample Village D,1
+LR100,Narayana Rao,Rama Rao,Sample Village E,LR181,G. Subba Rao,Subba Rao,Sample Village E,0
+LR162,Venkata Rao G,Venkata Rao,Sample Village B,LR164,Venkata Rao,Venkata Rao,Sample Village B,1
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,0
+LR036,Siva Kumar,Venkata Rao,Sample Village E,LR196,Siva Kumar,Narayana Rao,Sample Village B,0
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR197,G. Ravi Kumar,Krishna Rao,Sample Village B,0
+LR002,Venkata Rao K,Rama Rao,Sample Village A,LR004,Venkata Rao,Rama Rao,Sample Village A,1
+LR048,Srinivasa Rao,Narayana Rao,Sample Village B,LR077,B. Ravi Kumar,Rama Rao,Sample Village C,0
+LR140,Narayana Rao,Krishna Rao,Sample Village B,LR180,Narayana Rao,Krishna Rao,Sample Village A,0
+LR129,M. Krishna Reddy,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1
+LR110,Satya Narayana P,Subba Rao,Sample Village A,LR180,Narayana Rao,Krishna Rao,Sample Village A,0
+LR146,Lakshmi Narayana M,Venkata Rao,Sample Village B,LR147,M. Laxmi Narayana,Venkata Rao,Sample Village B,1
+LR082,Venkata Rao P,Krishna Rao,Sample Village E,LR192,Satya Narayana,Narayana Rao,Sample Village D,0
+LR130,Krishna Reddy M,Narayana Rao,Sample Village C,LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,1
+LR169,G. Krishna Reddy,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1
+LR173,G. Rama Krishna,Krishna Rao,Sample Village D,LR176,Rama Krishna,Krishna Rao,Sample Village D,1
+LR029,K. Satya Narayana,Subba Rao,Sample Village B,LR067,B. Laxmi Narayana,Subba Rao,Sample Village B,0
+LR191,G. Satyanarayana,Narayana Rao,Sample Village D,LR192,Satya Narayana,Narayana Rao,Sample Village D,1
+LR082,Venkata Rao P,Krishna Rao,Sample Village E,LR084,Venkata Rao,Krishna Rao,Sample Village E,1
+LR008,Srinivasa Rao,Krishna Rao,Sample Village B,LR048,Srinivasa Rao,Narayana Rao,Sample Village B,0
+LR125,M. Srinivasa Rao,Narayana Rao,Sample Village C,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,1
+LR125,M. Srinivasa Rao,Narayana Rao,Sample Village C,LR127,M. Srinivas Rao,Narayana Rao,Sample Village C,1
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR020,Narayana Rao,Rama Rao,Sample Village E,1
+LR058,Narayana Rao B,Subba Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,0
+LR148,Lakshmi Narayana,Venkata Rao,Sample Village B,LR156,Siva Kumar,Subba Rao,Sample Village D,0
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR139,M. Narayan Rao,Krishna Rao,Sample Village B,0
+LR044,Venkata Rao,Subba Rao,Sample Village E,LR164,Venkata Rao,Venkata Rao,Sample Village B,0
+LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,LR146,Lakshmi Narayana M,Venkata Rao,Sample Village B,1
+LR063,B. Subbarao,Krishna Rao,Sample Village C,LR064,Subba Rao,Krishna Rao,Sample Village C,1
+LR190,Satya Narayana G,Narayana Rao,Sample Village D,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,1
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,1
+LR137,M. Narayana Rao,Krishna Rao,Sample Village B,LR138,Narayana Rao M,Krishna Rao,Sample Village B,1
+LR170,Krishna Reddy G,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1
+LR048,Srinivasa Rao,Narayana Rao,Sample Village B,LR088,Srinivasa Rao,Krishna Rao,Sample Village A,0
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,0
+LR093,P. Rama Krishna,Rama Rao,Sample Village D,LR096,Rama Krishna,Rama Rao,Sample Village D,1
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR032,Satya Narayana,Subba Rao,Sample Village B,1
+LR123,M. Venkat Rao,Subba Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,1
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR172,Krishna Reddy,Subba Rao,Sample Village A,0
+LR008,Srinivasa Rao,Krishna Rao,Sample Village B,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,0
+LR104,Subba Rao,Krishna Rao,Sample Village E,LR144,Subba Rao,Krishna Rao,Sample Village A,0
+LR154,Siva Kumar M,Subba Rao,Sample Village D,LR156,Siva Kumar,Subba Rao,Sample Village D,1
+LR072,Satya Narayana,Krishna Rao,Sample Village A,LR152,Satya Narayana,Venkata Rao,Sample Village B,0
+LR105,P. Lakshmi Narayana,Krishna Rao,Sample Village E,LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,0
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR135,M. Ramakrishna,Subba Rao,Sample Village C,0
+LR174,Rama Krishna G,Krishna Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,1
+LR170,Krishna Reddy G,Subba Rao,Sample Village A,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,1
+LR047,B. Srinivas Rao,Narayana Rao,Sample Village B,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,0
+LR014,Rama Krishna K,Rama Rao,Sample Village E,LR015,K. Ramakrishna,Rama Rao,Sample Village E,1
+LR101,P. Subba Rao,Krishna Rao,Sample Village E,LR104,Subba Rao,Krishna Rao,Sample Village E,1
+LR117,P. Ravi Kumar,Krishna Rao,Sample Village A,LR118,Ravi Kumar P,Krishna Rao,Sample Village A,1
+LR101,P. Subba Rao,Krishna Rao,Sample Village E,LR102,Subba Rao P,Krishna Rao,Sample Village E,1
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR115,P. Shiva Kumar,Rama Rao,Sample Village B,0
+LR197,G. Ravi Kumar,Krishna Rao,Sample Village B,LR200,Ravi Kumar,Krishna Rao,Sample Village B,1
+LR090,Krishna Reddy P,Narayana Rao,Sample Village E,LR092,Krishna Reddy,Narayana Rao,Sample Village E,1
+LR045,B. Srinivasa Rao,Narayana Rao,Sample Village B,LR093,P. Rama Krishna,Rama Rao,Sample Village D,0
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,0
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR173,G. Rama Krishna,Krishna Rao,Sample Village D,0
+LR189,G. Satya Narayana,Narayana Rao,Sample Village D,LR190,Satya Narayana G,Narayana Rao,Sample Village D,1
+LR088,Srinivasa Rao,Krishna Rao,Sample Village A,LR193,G. Siva Kumar,Narayana Rao,Sample Village B,0
+LR144,Subba Rao,Krishna Rao,Sample Village A,LR184,Subba Rao,Subba Rao,Sample Village E,0
+LR174,Rama Krishna G,Krishna Rao,Sample Village D,LR176,Rama Krishna,Krishna Rao,Sample Village D,1
+LR138,Narayana Rao M,Krishna Rao,Sample Village B,LR140,Narayana Rao,Krishna Rao,Sample Village B,1
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR055,B. Ramakrishna,Krishna Rao,Sample Village A,1
+LR171,G. Krishn Reddy,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR154,Siva Kumar M,Subba Rao,Sample Village D,0
+LR129,M. Krishna Reddy,Narayana Rao,Sample Village C,LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,1
+LR056,Rama Krishna,Krishna Rao,Sample Village A,LR077,B. Ravi Kumar,Rama Rao,Sample Village C,0
+LR112,Satya Narayana,Subba Rao,Sample Village A,LR155,M. Shiva Kumar,Subba Rao,Sample Village D,0
+LR068,Lakshmi Narayana,Subba Rao,Sample Village B,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0
+LR083,P. Venkat Rao,Krishna Rao,Sample Village E,LR084,Venkata Rao,Krishna Rao,Sample Village E,1
+LR073,B. Siva Kumar,Rama Rao,Sample Village D,LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,0
+LR139,M. Narayan Rao,Krishna Rao,Sample Village B,LR148,Lakshmi Narayana,Venkata Rao,Sample Village B,0
+LR182,Subba Rao G,Subba Rao,Sample Village E,LR184,Subba Rao,Subba Rao,Sample Village E,1
+LR051,B. Krishn Reddy,Narayana Rao,Sample Village E,LR141,M. Subba Rao,Krishna Rao,Sample Village A,0
+LR098,Narayana Rao P,Rama Rao,Sample Village E,LR199,G. Ravikumar,Krishna Rao,Sample Village B,0
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR190,Satya Narayana G,Narayana Rao,Sample Village D,0
+LR183,G. Subbarao,Subba Rao,Sample Village E,LR184,Subba Rao,Subba Rao,Sample Village E,1
+LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1
+LR062,Subba Rao B,Krishna Rao,Sample Village C,LR180,Narayana Rao,Krishna Rao,Sample Village A,0
+LR120,Ravi Kumar,Krishna Rao,Sample Village A,LR200,Ravi Kumar,Krishna Rao,Sample Village B,0
+LR130,Krishna Reddy M,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR053,B. Rama Krishna,Krishna Rao,Sample Village A,0
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR003,K. Venkat Rao,Rama Rao,Sample Village A,1
+LR064,Subba Rao,Krishna Rao,Sample Village C,LR184,Subba Rao,Subba Rao,Sample Village E,0
+LR097,P. Narayana Rao,Rama Rao,Sample Village E,LR099,P. Narayan Rao,Rama Rao,Sample Village E,1
+LR137,M. Narayana Rao,Krishna Rao,Sample Village B,LR140,Narayana Rao,Krishna Rao,Sample Village B,1
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR075,B. Shiva Kumar,Rama Rao,Sample Village D,0
+LR040,Ravi Kumar,Rama Rao,Sample Village E,LR123,M. Venkat Rao,Subba Rao,Sample Village A,0
+LR102,Subba Rao P,Krishna Rao,Sample Village E,LR103,P. Subbarao,Krishna Rao,Sample Village E,1
+LR161,G. Venkata Rao,Venkata Rao,Sample Village B,LR162,Venkata Rao G,Venkata Rao,Sample Village B,1
+LR081,P. Venkata Rao,Krishna Rao,Sample Village E,LR083,P. Venkat Rao,Krishna Rao,Sample Village E,1
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR156,Siva Kumar,Subba Rao,Sample Village D,0
+LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,LR138,Narayana Rao M,Krishna Rao,Sample Village B,0
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR149,M. Satya Narayana,Venkata Rao,Sample Village B,0
+LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,LR150,Satya Narayana M,Venkata Rao,Sample Village B,0
+LR004,Venkata Rao,Rama Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,0
+LR121,M. Venkata Rao,Subba Rao,Sample Village A,LR132,Krishna Reddy,Narayana Rao,Sample Village C,0
+LR013,K. Rama Krishna,Rama Rao,Sample Village E,LR195,G. Shiva Kumar,Narayana Rao,Sample Village B,0
+LR169,G. Krishna Reddy,Subba Rao,Sample Village A,LR170,Krishna Reddy G,Subba Rao,Sample Village A,1
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR112,Satya Narayana,Subba Rao,Sample Village A,0
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR195,G. Shiva Kumar,Narayana Rao,Sample Village B,0
+LR041,B. Venkata Rao,Subba Rao,Sample Village E,LR043,B. Venkat Rao,Subba Rao,Sample Village E,1
+LR069,B. Satya Narayana,Krishna Rao,Sample Village A,LR100,Narayana Rao,Rama Rao,Sample Village E,0
+LR149,M. Satya Narayana,Venkata Rao,Sample Village B,LR150,Satya Narayana M,Venkata Rao,Sample Village B,1
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR192,Satya Narayana,Narayana Rao,Sample Village D,0
+LR141,M. Subba Rao,Krishna Rao,Sample Village A,LR144,Subba Rao,Krishna Rao,Sample Village A,1
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR198,Ravi Kumar G,Krishna Rao,Sample Village B,0
+LR172,Krishna Reddy,Subba Rao,Sample Village A,LR179,G. Narayan Rao,Krishna Rao,Sample Village A,0
+LR025,K. Lakshmi Narayana,Rama Rao,Sample Village A,LR182,Subba Rao G,Subba Rao,Sample Village E,0
+LR021,K. Subba Rao,Narayana Rao,Sample Village A,LR024,Subba Rao,Narayana Rao,Sample Village A,1
+LR133,M. Rama Krishna,Subba Rao,Sample Village C,LR135,M. Ramakrishna,Subba Rao,Sample Village C,1
+LR159,M. Ravikumar,Narayana Rao,Sample Village C,LR160,Ravi Kumar,Narayana Rao,Sample Village C,1
+LR046,Srinivasa Rao B,Narayana Rao,Sample Village B,LR158,Ravi Kumar M,Narayana Rao,Sample Village C,0
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR054,Rama Krishna B,Krishna Rao,Sample Village A,1

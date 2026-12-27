@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landowner Matching System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Landowner Matching System</h1>
+        <p>State Land Records Office</p>
+    </header>
+
+    <main>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+            <div class="stat-card">
+                <h3>Total Records</h3>
+                <h2 id="totalRecords">-</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Approved Links</h3>
+                <h2 id="totalLinks">-</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Audit Entries</h3>
+                <h2 id="totalAudits">-</h2>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <button onclick="showSection('searchSection')">
+                Find Matches
+            </button>
+
+            <button onclick="showSection('newRecordSection')">
+                New Record
+            </button>
+
+            <button onclick="showSection('linksSection')">
+                Approved Links
+            </button>
+
+            <button onclick="showSection('auditSection')">
+                Audit History
+            </button>
+        </nav>
+
+        <p id="message" role="status"></p>
+
+        <!-- Find Matches -->
+        <section id="searchSection">
+
+            <h2>Find Probable Matches</h2>
+
+            <form id="searchForm">
+                <label for="recordSelect">Select Land Record</label>
+                <select id="recordSelect" required></select>
+
+                <button type="submit">Search Matches</button>
+            </form>
+
+            <div id="selectedRecord"></div>
+
+            <h3>Matching Candidates</h3>
+
+            <div id="matchResults"></div>
+
+        </section>
+
+        <!-- New Record -->
+        <section id="newRecordSection" hidden>
+
+            <h2>Register New Land Record</h2>
+
+            <form id="newRecordForm">
+
+                <label for="recordId">Record ID</label>
+                <input id="recordId" maxlength="20" required>
+
+                <label for="ownerName">Owner Name</label>
+                <input id="ownerName" maxlength="150" required>
+
+                <label for="fatherName">Father's Name</label>
+                <input id="fatherName" maxlength="150" required>
+
+                <label for="village">Village</label>
+                <input id="village" maxlength="150" required>
+
+                <button type="submit">
+                    Validate and Register
+                </button>
+
+            </form>
+
+            <div id="newRecordResults"></div>
+
+        </section>
+
+        <!-- Approved Links -->
+        <section id="linksSection" hidden>
+
+            <h2>Officer-Approved Record Links</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Record 1</th>
+                            <th>Record 2</th>
+                            <th>Match Score</th>
+                            <th>Approved By</th>
+                            <th>Approved At</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="linksBody"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Audit History -->
+        <section id="auditSection" hidden>
+
+            <h2>Officer Audit History</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Record 1</th>
+                            <th>Record 2</th>
+                            <th>Action</th>
+                            <th>Officer</th>
+                            <th>Action Time</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="auditBody"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Landowner Matching System | Prototype using synthetic data
+    </footer>
+
+</body>
+</html>

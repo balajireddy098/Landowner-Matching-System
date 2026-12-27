@@ -1,0 +1,21 @@
+search_name,stored_name,father_name,village,difference_type
+P. Subbarao,P. Subba Rao,Krishna Rao,Sample Village E,Spelling
+Rama Krishna G,G. Rama Krishna,Krishna Rao,Sample Village D,Word order
+P. Laxmi Narayana,P. Lakshmi Narayana,Krishna Rao,Sample Village E,Spelling
+Narayana Rao,M. Narayana Rao,Krishna Rao,Sample Village B,Initials
+Satya Narayana,P. Satya Narayana,Subba Rao,Sample Village A,Initials
+M. Narayan Rao,M. Narayana Rao,Krishna Rao,Sample Village B,Spelling
+Subba Rao P,P. Subba Rao,Krishna Rao,Sample Village E,Word order
+Satya Narayana G,G. Satya Narayana,Narayana Rao,Sample Village D,Word order
+Venkata Rao,B. Venkata Rao,Subba Rao,Sample Village E,Initials
+B. Laxmi Narayana,B. Lakshmi Narayana,Subba Rao,Sample Village B,Spelling
+Subba Rao,M. Subba Rao,Krishna Rao,Sample Village A,Initials
+M. Krishn Reddy,M. Krishna Reddy,Narayana Rao,Sample Village C,Spelling
+Narayana Rao,B. Narayana Rao,Subba Rao,Sample Village D,Initials
+G. Shiva Kumar,G. Siva Kumar,Narayana Rao,Sample Village B,Spelling
+Subba Rao,P. Subba Rao,Krishna Rao,Sample Village E,Initials
+Lakshmi Narayana,G. Lakshmi Narayana,Krishna Rao,Sample Village B,Initials
+Venkata Rao K,K. Venkata Rao,Rama Rao,Sample Village A,Word order
+P. Narayan Rao,P. Narayana Rao,Rama Rao,Sample Village E,Spelling
+Satya Narayana,B. Satya Narayana,Krishna Rao,Sample Village A,Initials
+Lakshmi Narayana,M. Lakshmi Narayana,Venkata Rao,Sample Village B,Initials

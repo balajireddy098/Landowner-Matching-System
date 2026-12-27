@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Java and Maven
+target/
+*.class
+
+# Credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system
+Thumbs.db
+.DS_Store

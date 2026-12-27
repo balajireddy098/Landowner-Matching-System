@@ -1,0 +1,201 @@
+record_id_1,name_1,father_1,village_1,record_id_2,name_2,father_2,village_2,actual_match,name_score,sound_score,father_score,village_score,match_score,probable_match,predicted_match,outcome
+LR127,M. Srinivas Rao,Narayana Rao,Sample Village C,LR128,Srinivasa Rao,Narayana Rao,Sample Village C,1,91.67,100.0,100.0,100,96.25,True,1,TP
+LR061,B. Subba Rao,Krishna Rao,Sample Village C,LR063,B. Subbarao,Krishna Rao,Sample Village C,1,100.0,66.67,100.0,100,95.0,True,1,TP
+LR076,Siva Kumar,Rama Rao,Sample Village D,LR196,Siva Kumar,Narayana Rao,Sample Village B,0,100.0,100.0,66.67,0,76.67,False,0,TN
+LR128,Srinivasa Rao,Narayana Rao,Sample Village C,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,0,100.0,100.0,57.14,0,74.29,False,0,TN
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR072,Satya Narayana,Krishna Rao,Sample Village A,0,100.0,100.0,55.56,0,73.89,False,0,TN
+LR038,Ravi Kumar K,Rama Rao,Sample Village E,LR039,K. Ravikumar,Rama Rao,Sample Village E,1,90.0,66.67,100.0,100,90.5,True,1,TP
+LR117,P. Ravi Kumar,Krishna Rao,Sample Village A,LR120,Ravi Kumar,Krishna Rao,Sample Village A,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR041,B. Venkata Rao,Subba Rao,Sample Village E,0,52.17,40.0,53.33,100,57.81,False,0,TN
+LR073,B. Siva Kumar,Rama Rao,Sample Village D,LR074,Siva Kumar B,Rama Rao,Sample Village D,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR037,K. Ravi Kumar,Rama Rao,Sample Village E,LR038,Ravi Kumar K,Rama Rao,Sample Village E,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR055,B. Ramakrishna,Krishna Rao,Sample Village A,1,91.67,66.67,100.0,100,91.25,True,1,TP
+LR020,Narayana Rao,Rama Rao,Sample Village E,LR060,Narayana Rao,Subba Rao,Sample Village D,0,100.0,100.0,53.33,0,73.33,False,0,TN
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR056,Rama Krishna,Krishna Rao,Sample Village A,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR080,Ravi Kumar,Rama Rao,Sample Village C,LR200,Ravi Kumar,Krishna Rao,Sample Village B,0,100.0,100.0,58.82,0,74.71,False,0,TN
+LR038,Ravi Kumar K,Rama Rao,Sample Village E,LR040,Ravi Kumar,Rama Rao,Sample Village E,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR173,G. Rama Krishna,Krishna Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,1,100.0,66.67,100.0,100,95.0,True,1,TP
+LR046,Srinivasa Rao B,Narayana Rao,Sample Village B,LR048,Srinivasa Rao,Narayana Rao,Sample Village B,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR110,Satya Narayana P,Subba Rao,Sample Village A,LR112,Satya Narayana,Subba Rao,Sample Village A,1,96.3,100.0,100.0,100,98.33,True,1,TP
+LR034,Siva Kumar K,Venkata Rao,Sample Village E,LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR090,Krishna Reddy P,Narayana Rao,Sample Village E,LR091,P. Krishn Reddy,Narayana Rao,Sample Village E,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR012,Krishna Reddy,Subba Rao,Sample Village B,1,91.67,100.0,100.0,100,96.25,True,1,TP
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR112,Satya Narayana,Subba Rao,Sample Village A,0,100.0,100.0,100.0,0,85.0,True,1,FP
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR079,B. Ravikumar,Rama Rao,Sample Village C,0,28.5,33.33,53.33,0,31.16,False,0,TN
+LR149,M. Satya Narayana,Venkata Rao,Sample Village B,LR152,Satya Narayana,Venkata Rao,Sample Village B,1,96.3,100.0,100.0,100,98.33,True,1,TP
+LR028,Lakshmi Narayana,Rama Rao,Sample Village A,LR147,M. Laxmi Narayana,Venkata Rao,Sample Village B,0,82.76,100.0,58.82,0,66.95,False,0,TN
+LR020,Narayana Rao,Rama Rao,Sample Village E,LR037,K. Ravi Kumar,Rama Rao,Sample Village E,0,38.1,22.22,100.0,100,60.48,False,0,TN
+LR003,K. Venkat Rao,Rama Rao,Sample Village A,LR004,Venkata Rao,Rama Rao,Sample Village A,1,90.0,100.0,100.0,100,95.5,True,1,TP
+LR194,Siva Kumar G,Narayana Rao,Sample Village B,LR196,Siva Kumar,Narayana Rao,Sample Village B,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR079,B. Ravikumar,Rama Rao,Sample Village C,LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,0,36.19,36.36,58.82,0,36.45,False,0,TN
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR153,M. Siva Kumar,Subba Rao,Sample Village D,0,36.36,50.0,42.11,0,34.39,False,0,TN
+LR076,Siva Kumar,Rama Rao,Sample Village D,LR156,Siva Kumar,Subba Rao,Sample Village D,0,100.0,100.0,53.33,100,88.33,True,1,FP
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR056,Rama Krishna,Krishna Rao,Sample Village A,0,66.67,76.92,55.56,0,55.43,False,0,TN
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR025,K. Lakshmi Narayana,Rama Rao,Sample Village A,0,64.29,61.54,100.0,0,63.16,False,0,TN
+LR112,Satya Narayana,Subba Rao,Sample Village A,LR192,Satya Narayana,Narayana Rao,Sample Village D,0,100.0,100.0,42.11,0,70.53,False,0,TN
+LR012,Krishna Reddy,Subba Rao,Sample Village B,LR052,Krishna Reddy,Narayana Rao,Sample Village E,0,100.0,100.0,42.11,0,70.53,False,0,TN
+LR074,Siva Kumar B,Rama Rao,Sample Village D,LR076,Siva Kumar,Rama Rao,Sample Village D,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR002,Venkata Rao K,Rama Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR069,B. Satya Narayana,Krishna Rao,Sample Village A,LR070,Satya Narayana B,Krishna Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR013,K. Rama Krishna,Rama Rao,Sample Village E,LR016,Rama Krishna,Rama Rao,Sample Village E,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR167,G. Srinivas Rao,Krishna Rao,Sample Village A,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,1,91.67,100.0,100.0,100,96.25,True,1,TP
+LR028,Lakshmi Narayana,Rama Rao,Sample Village A,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0,100.0,100.0,58.82,0,74.71,False,0,TN
+LR067,B. Laxmi Narayana,Subba Rao,Sample Village B,LR068,Lakshmi Narayana,Subba Rao,Sample Village B,1,82.76,100.0,100.0,100,92.24,True,1,TP
+LR158,Ravi Kumar M,Narayana Rao,Sample Village C,LR159,M. Ravikumar,Narayana Rao,Sample Village C,1,90.0,66.67,100.0,100,90.5,True,1,TP
+LR134,Rama Krishna M,Subba Rao,Sample Village C,LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,0,58.46,57.14,44.44,0,45.99,False,0,TN
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR012,Krishna Reddy,Subba Rao,Sample Village B,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR136,Rama Krishna,Subba Rao,Sample Village C,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0,61.54,57.14,55.56,0,50.15,False,0,TN
+LR181,G. Subba Rao,Subba Rao,Sample Village E,LR182,Subba Rao G,Subba Rao,Sample Village E,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR162,Venkata Rao G,Venkata Rao,Sample Village B,0,38.1,40.0,58.82,100,52.85,False,0,TN
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR014,Rama Krishna K,Rama Rao,Sample Village E,0,66.67,76.92,53.33,0,54.87,False,0,TN
+LR003,K. Venkat Rao,Rama Rao,Sample Village A,LR096,Rama Krishna,Rama Rao,Sample Village D,0,38.1,36.36,100.0,0,47.6,False,0,TN
+LR016,Rama Krishna,Rama Rao,Sample Village E,LR176,Rama Krishna,Krishna Rao,Sample Village D,0,100.0,100.0,58.82,0,74.71,False,0,TN
+LR109,P. Satya Narayana,Subba Rao,Sample Village A,LR143,M. Subbarao,Krishna Rao,Sample Village A,0,34.78,20.0,55.56,100,47.54,False,0,TN
+LR102,Subba Rao P,Krishna Rao,Sample Village E,LR198,Ravi Kumar G,Krishna Rao,Sample Village B,0,31.58,28.57,100.0,0,43.5,False,0,TN
+LR157,M. Ravi Kumar,Narayana Rao,Sample Village C,LR159,M. Ravikumar,Narayana Rao,Sample Village C,1,100.0,66.67,100.0,100,95.0,True,1,TP
+LR041,B. Venkata Rao,Subba Rao,Sample Village E,LR098,Narayana Rao P,Rama Rao,Sample Village E,0,52.17,40.0,53.33,100,57.81,False,0,TN
+LR179,G. Narayan Rao,Krishna Rao,Sample Village A,LR180,Narayana Rao,Krishna Rao,Sample Village A,1,90.91,100.0,100.0,100,95.91,True,1,TP
+LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,0,33.33,46.15,55.56,100,50.81,False,0,TN
+LR095,P. Ramakrishna,Rama Rao,Sample Village D,LR105,P. Lakshmi Narayana,Krishna Rao,Sample Village E,0,50.0,42.86,58.82,0,43.63,False,0,TN
+LR061,B. Subba Rao,Krishna Rao,Sample Village C,LR064,Subba Rao,Krishna Rao,Sample Village C,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR121,M. Venkata Rao,Subba Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR018,Narayana Rao K,Rama Rao,Sample Village E,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR128,Srinivasa Rao,Narayana Rao,Sample Village C,0,54.55,54.55,66.67,0,49.39,False,0,TN
+LR011,K. Krishn Reddy,Subba Rao,Sample Village B,LR090,Krishna Reddy P,Narayana Rao,Sample Village E,0,90.87,100.0,42.11,0,66.42,False,0,TN
+LR114,Siva Kumar P,Rama Rao,Sample Village B,LR115,P. Shiva Kumar,Rama Rao,Sample Village B,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR157,M. Ravi Kumar,Narayana Rao,Sample Village C,LR160,Ravi Kumar,Narayana Rao,Sample Village C,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR029,K. Satya Narayana,Subba Rao,Sample Village B,LR030,Satya Narayana K,Subba Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR107,P. Laxmi Narayana,Krishna Rao,Sample Village E,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,0,38.0,42.86,57.14,0,37.81,False,0,TN
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,0,91.67,100.0,42.11,0,66.78,False,0,TN
+LR045,B. Srinivasa Rao,Narayana Rao,Sample Village B,LR047,B. Srinivas Rao,Narayana Rao,Sample Village B,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR152,Satya Narayana,Venkata Rao,Sample Village B,0,100.0,100.0,44.44,100,86.11,True,1,FP
+LR012,Krishna Reddy,Subba Rao,Sample Village B,LR092,Krishna Reddy,Narayana Rao,Sample Village E,0,100.0,100.0,42.11,0,70.53,False,0,TN
+LR182,Subba Rao G,Subba Rao,Sample Village E,LR183,G. Subbarao,Subba Rao,Sample Village E,1,88.89,66.67,100.0,100,90.0,True,1,TP
+LR089,P. Krishna Reddy,Narayana Rao,Sample Village E,LR092,Krishna Reddy,Narayana Rao,Sample Village E,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR113,P. Siva Kumar,Rama Rao,Sample Village B,LR114,Siva Kumar P,Rama Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR088,Srinivasa Rao,Krishna Rao,Sample Village A,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR084,Venkata Rao,Krishna Rao,Sample Village E,LR124,Venkata Rao,Subba Rao,Sample Village A,0,100.0,100.0,55.56,0,73.89,False,0,TN
+LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,0,37.04,46.15,57.14,0,37.88,False,0,TN
+LR004,Venkata Rao,Rama Rao,Sample Village A,LR044,Venkata Rao,Subba Rao,Sample Village E,0,100.0,100.0,53.33,0,73.33,False,0,TN
+LR034,Siva Kumar K,Venkata Rao,Sample Village E,LR093,P. Rama Krishna,Rama Rao,Sample Village D,0,38.0,54.55,58.82,0,39.99,False,0,TN
+LR140,Narayana Rao,Krishna Rao,Sample Village B,LR141,M. Subba Rao,Krishna Rao,Sample Village A,0,40.0,25.0,100.0,0,46.75,False,0,TN
+LR103,P. Subbarao,Krishna Rao,Sample Village E,LR104,Subba Rao,Krishna Rao,Sample Village E,1,94.12,66.67,100.0,100,92.35,True,1,TP
+LR037,K. Ravi Kumar,Rama Rao,Sample Village E,LR040,Ravi Kumar,Rama Rao,Sample Village E,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR056,Rama Krishna,Krishna Rao,Sample Village A,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR144,Subba Rao,Krishna Rao,Sample Village A,LR186,Lakshmi Narayana G,Krishna Rao,Sample Village B,0,33.33,18.18,100.0,0,42.73,False,0,TN
+LR093,P. Rama Krishna,Rama Rao,Sample Village D,LR094,Rama Krishna P,Rama Rao,Sample Village D,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR100,Narayana Rao,Rama Rao,Sample Village E,LR181,G. Subba Rao,Subba Rao,Sample Village E,0,40.0,25.0,53.33,100,50.08,False,0,TN
+LR162,Venkata Rao G,Venkata Rao,Sample Village B,LR164,Venkata Rao,Venkata Rao,Sample Village B,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,0,50.0,36.36,58.82,0,42.66,False,0,TN
+LR036,Siva Kumar,Venkata Rao,Sample Village E,LR196,Siva Kumar,Narayana Rao,Sample Village B,0,100.0,100.0,57.14,0,74.29,False,0,TN
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR197,G. Ravi Kumar,Krishna Rao,Sample Village B,0,34.78,36.36,55.56,100,50.0,False,0,TN
+LR002,Venkata Rao K,Rama Rao,Sample Village A,LR004,Venkata Rao,Rama Rao,Sample Village A,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR048,Srinivasa Rao,Narayana Rao,Sample Village B,LR077,B. Ravi Kumar,Rama Rao,Sample Village C,0,36.36,40.0,66.67,0,39.03,False,0,TN
+LR140,Narayana Rao,Krishna Rao,Sample Village B,LR180,Narayana Rao,Krishna Rao,Sample Village A,0,100.0,100.0,100.0,0,85.0,True,1,FP
+LR129,M. Krishna Reddy,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR110,Satya Narayana P,Subba Rao,Sample Village A,LR180,Narayana Rao,Krishna Rao,Sample Village A,0,72.0,66.67,55.56,100,71.29,False,0,TN
+LR146,Lakshmi Narayana M,Venkata Rao,Sample Village B,LR147,M. Laxmi Narayana,Venkata Rao,Sample Village B,1,86.67,100.0,100.0,100,94.0,True,1,TP
+LR082,Venkata Rao P,Krishna Rao,Sample Village E,LR192,Satya Narayana,Narayana Rao,Sample Village D,0,50.0,50.0,57.14,0,44.29,False,0,TN
+LR130,Krishna Reddy M,Narayana Rao,Sample Village C,LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR169,G. Krishna Reddy,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR173,G. Rama Krishna,Krishna Rao,Sample Village D,LR176,Rama Krishna,Krishna Rao,Sample Village D,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR029,K. Satya Narayana,Subba Rao,Sample Village B,LR067,B. Laxmi Narayana,Subba Rao,Sample Village B,0,64.29,53.33,100.0,100,76.93,False,0,TN
+LR191,G. Satyanarayana,Narayana Rao,Sample Village D,LR192,Satya Narayana,Narayana Rao,Sample Village D,1,96.3,57.14,100.0,100,91.9,True,1,TP
+LR082,Venkata Rao P,Krishna Rao,Sample Village E,LR084,Venkata Rao,Krishna Rao,Sample Village E,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR008,Srinivasa Rao,Krishna Rao,Sample Village B,LR048,Srinivasa Rao,Narayana Rao,Sample Village B,0,100.0,100.0,57.14,100,89.29,True,1,FP
+LR125,M. Srinivasa Rao,Narayana Rao,Sample Village C,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR125,M. Srinivasa Rao,Narayana Rao,Sample Village C,LR127,M. Srinivas Rao,Narayana Rao,Sample Village C,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR018,Narayana Rao K,Rama Rao,Sample Village E,LR020,Narayana Rao,Rama Rao,Sample Village E,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR058,Narayana Rao B,Subba Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,0,43.18,36.36,55.56,100,53.78,False,0,TN
+LR148,Lakshmi Narayana,Venkata Rao,Sample Village B,LR156,Siva Kumar,Subba Rao,Sample Village D,0,41.67,46.15,44.44,0,36.78,False,0,TN
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR139,M. Narayan Rao,Krishna Rao,Sample Village B,0,36.36,20.0,50.0,0,31.86,False,0,TN
+LR044,Venkata Rao,Subba Rao,Sample Village E,LR164,Venkata Rao,Venkata Rao,Sample Village B,0,100.0,100.0,44.44,0,71.11,False,0,TN
+LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,LR146,Lakshmi Narayana M,Venkata Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR063,B. Subbarao,Krishna Rao,Sample Village C,LR064,Subba Rao,Krishna Rao,Sample Village C,1,94.12,66.67,100.0,100,92.35,True,1,TP
+LR190,Satya Narayana G,Narayana Rao,Sample Village D,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,1,92.86,57.14,100.0,100,90.36,True,1,TP
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR137,M. Narayana Rao,Krishna Rao,Sample Village B,LR138,Narayana Rao M,Krishna Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR170,Krishna Reddy G,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR048,Srinivasa Rao,Narayana Rao,Sample Village B,LR088,Srinivasa Rao,Krishna Rao,Sample Village A,0,100.0,100.0,57.14,0,74.29,False,0,TN
+LR054,Rama Krishna B,Krishna Rao,Sample Village A,LR145,M. Lakshmi Narayana,Venkata Rao,Sample Village B,0,58.46,57.14,50.0,0,47.38,False,0,TN
+LR093,P. Rama Krishna,Rama Rao,Sample Village D,LR096,Rama Krishna,Rama Rao,Sample Village D,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR032,Satya Narayana,Subba Rao,Sample Village B,1,96.3,100.0,100.0,100,98.33,True,1,TP
+LR123,M. Venkat Rao,Subba Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,1,90.0,100.0,100.0,100,95.5,True,1,TP
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR172,Krishna Reddy,Subba Rao,Sample Village A,0,100.0,100.0,42.11,0,70.53,False,0,TN
+LR008,Srinivasa Rao,Krishna Rao,Sample Village B,LR168,Srinivasa Rao,Krishna Rao,Sample Village A,0,100.0,100.0,100.0,0,85.0,True,1,FP
+LR104,Subba Rao,Krishna Rao,Sample Village E,LR144,Subba Rao,Krishna Rao,Sample Village A,0,100.0,100.0,100.0,0,85.0,True,1,FP
+LR154,Siva Kumar M,Subba Rao,Sample Village D,LR156,Siva Kumar,Subba Rao,Sample Village D,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR072,Satya Narayana,Krishna Rao,Sample Village A,LR152,Satya Narayana,Venkata Rao,Sample Village B,0,100.0,100.0,50.0,0,72.5,False,0,TN
+LR105,P. Lakshmi Narayana,Krishna Rao,Sample Village E,LR166,Srinivasa Rao G,Krishna Rao,Sample Village A,0,42.22,42.86,100.0,0,50.43,False,0,TN
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR135,M. Ramakrishna,Subba Rao,Sample Village C,0,39.58,30.77,100.0,0,47.43,False,0,TN
+LR174,Rama Krishna G,Krishna Rao,Sample Village D,LR175,G. Ramakrishna,Krishna Rao,Sample Village D,1,91.67,66.67,100.0,100,91.25,True,1,TP
+LR170,Krishna Reddy G,Subba Rao,Sample Village A,LR171,G. Krishn Reddy,Subba Rao,Sample Village A,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR047,B. Srinivas Rao,Narayana Rao,Sample Village B,LR191,G. Satyanarayana,Narayana Rao,Sample Village D,0,38.46,46.15,100.0,0,49.23,False,0,TN
+LR014,Rama Krishna K,Rama Rao,Sample Village E,LR015,K. Ramakrishna,Rama Rao,Sample Village E,1,91.67,66.67,100.0,100,91.25,True,1,TP
+LR101,P. Subba Rao,Krishna Rao,Sample Village E,LR104,Subba Rao,Krishna Rao,Sample Village E,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR117,P. Ravi Kumar,Krishna Rao,Sample Village A,LR118,Ravi Kumar P,Krishna Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR101,P. Subba Rao,Krishna Rao,Sample Village E,LR102,Subba Rao P,Krishna Rao,Sample Village E,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR092,Krishna Reddy,Narayana Rao,Sample Village E,LR115,P. Shiva Kumar,Rama Rao,Sample Village B,0,43.48,50.0,66.67,0,43.73,False,0,TN
+LR197,G. Ravi Kumar,Krishna Rao,Sample Village B,LR200,Ravi Kumar,Krishna Rao,Sample Village B,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR090,Krishna Reddy P,Narayana Rao,Sample Village E,LR092,Krishna Reddy,Narayana Rao,Sample Village E,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR045,B. Srinivasa Rao,Narayana Rao,Sample Village B,LR093,P. Rama Krishna,Rama Rao,Sample Village D,0,41.3,50.0,66.67,0,42.75,False,0,TN
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR126,Srinivasa Rao M,Narayana Rao,Sample Village C,0,38.46,46.15,42.11,0,34.76,False,0,TN
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR173,G. Rama Krishna,Krishna Rao,Sample Village D,0,50.0,54.55,58.82,0,45.39,False,0,TN
+LR189,G. Satya Narayana,Narayana Rao,Sample Village D,LR190,Satya Narayana G,Narayana Rao,Sample Village D,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR088,Srinivasa Rao,Krishna Rao,Sample Village A,LR193,G. Siva Kumar,Narayana Rao,Sample Village B,0,54.55,54.55,57.14,0,47.01,False,0,TN
+LR144,Subba Rao,Krishna Rao,Sample Village A,LR184,Subba Rao,Subba Rao,Sample Village E,0,100.0,100.0,55.56,0,73.89,False,0,TN
+LR174,Rama Krishna G,Krishna Rao,Sample Village D,LR176,Rama Krishna,Krishna Rao,Sample Village D,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR138,Narayana Rao M,Krishna Rao,Sample Village B,LR140,Narayana Rao,Krishna Rao,Sample Village B,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR055,B. Ramakrishna,Krishna Rao,Sample Village A,1,100.0,66.67,100.0,100,95.0,True,1,TP
+LR171,G. Krishn Reddy,Subba Rao,Sample Village A,LR172,Krishna Reddy,Subba Rao,Sample Village A,1,91.67,100.0,100.0,100,96.25,True,1,TP
+LR010,Krishna Reddy K,Subba Rao,Sample Village B,LR154,Siva Kumar M,Subba Rao,Sample Village D,0,36.19,50.0,100.0,0,48.79,False,0,TN
+LR129,M. Krishna Reddy,Narayana Rao,Sample Village C,LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR056,Rama Krishna,Krishna Rao,Sample Village A,LR077,B. Ravi Kumar,Rama Rao,Sample Village C,0,47.62,40.0,58.82,0,42.13,False,0,TN
+LR112,Satya Narayana,Subba Rao,Sample Village A,LR155,M. Shiva Kumar,Subba Rao,Sample Village D,0,33.33,33.33,100.0,0,45.0,False,0,TN
+LR068,Lakshmi Narayana,Subba Rao,Sample Village B,LR188,Lakshmi Narayana,Krishna Rao,Sample Village B,0,100.0,100.0,55.56,100,88.89,True,1,FP
+LR083,P. Venkat Rao,Krishna Rao,Sample Village E,LR084,Venkata Rao,Krishna Rao,Sample Village E,1,90.0,100.0,100.0,100,95.5,True,1,TP
+LR073,B. Siva Kumar,Rama Rao,Sample Village D,LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,0,52.17,54.55,58.82,0,46.37,False,0,TN
+LR139,M. Narayan Rao,Krishna Rao,Sample Village B,LR148,Lakshmi Narayana,Venkata Rao,Sample Village B,0,69.23,61.54,50.0,100,67.88,False,0,TN
+LR182,Subba Rao G,Subba Rao,Sample Village E,LR184,Subba Rao,Subba Rao,Sample Village E,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR051,B. Krishn Reddy,Narayana Rao,Sample Village E,LR141,M. Subba Rao,Krishna Rao,Sample Village A,0,20.0,40.0,57.14,0,29.29,False,0,TN
+LR098,Narayana Rao P,Rama Rao,Sample Village E,LR199,G. Ravikumar,Krishna Rao,Sample Village B,0,38.0,40.0,58.82,0,37.81,False,0,TN
+LR030,Satya Narayana K,Subba Rao,Sample Village B,LR190,Satya Narayana G,Narayana Rao,Sample Village D,0,95.0,100.0,42.11,0,68.28,False,0,TN
+LR183,G. Subbarao,Subba Rao,Sample Village E,LR184,Subba Rao,Subba Rao,Sample Village E,1,94.12,66.67,100.0,100,92.35,True,1,TP
+LR131,M. Krishn Reddy,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1,91.67,100.0,100.0,100,96.25,True,1,TP
+LR062,Subba Rao B,Krishna Rao,Sample Village C,LR180,Narayana Rao,Krishna Rao,Sample Village A,0,40.0,25.0,100.0,0,46.75,False,0,TN
+LR120,Ravi Kumar,Krishna Rao,Sample Village A,LR200,Ravi Kumar,Krishna Rao,Sample Village B,0,100.0,100.0,100.0,0,85.0,True,1,FP
+LR130,Krishna Reddy M,Narayana Rao,Sample Village C,LR132,Krishna Reddy,Narayana Rao,Sample Village C,1,96.0,100.0,100.0,100,98.2,True,1,TP
+LR017,K. Narayana Rao,Rama Rao,Sample Village E,LR053,B. Rama Krishna,Krishna Rao,Sample Village A,0,50.0,54.55,58.82,0,45.39,False,0,TN
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR003,K. Venkat Rao,Rama Rao,Sample Village A,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR064,Subba Rao,Krishna Rao,Sample Village C,LR184,Subba Rao,Subba Rao,Sample Village E,0,100.0,100.0,55.56,0,73.89,False,0,TN
+LR097,P. Narayana Rao,Rama Rao,Sample Village E,LR099,P. Narayan Rao,Rama Rao,Sample Village E,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR137,M. Narayana Rao,Krishna Rao,Sample Village B,LR140,Narayana Rao,Krishna Rao,Sample Village B,1,95.65,100.0,100.0,100,98.04,True,1,TP
+LR001,K. Venkata Rao,Rama Rao,Sample Village A,LR075,B. Shiva Kumar,Rama Rao,Sample Village D,0,36.36,40.0,100.0,0,47.36,False,0,TN
+LR040,Ravi Kumar,Rama Rao,Sample Village E,LR123,M. Venkat Rao,Subba Rao,Sample Village A,0,42.11,44.44,53.33,0,38.95,False,0,TN
+LR102,Subba Rao P,Krishna Rao,Sample Village E,LR103,P. Subbarao,Krishna Rao,Sample Village E,1,88.89,66.67,100.0,100,90.0,True,1,TP
+LR161,G. Venkata Rao,Venkata Rao,Sample Village B,LR162,Venkata Rao G,Venkata Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR081,P. Venkata Rao,Krishna Rao,Sample Village E,LR083,P. Venkat Rao,Krishna Rao,Sample Village E,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR156,Siva Kumar,Subba Rao,Sample Village D,0,90.0,100.0,44.44,0,66.61,False,0,TN
+LR086,Srinivasa Rao P,Krishna Rao,Sample Village A,LR138,Narayana Rao M,Krishna Rao,Sample Village B,0,48.0,36.36,100.0,0,52.05,False,0,TN
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR149,M. Satya Narayana,Venkata Rao,Sample Village B,0,40.0,33.33,100.0,0,48.0,False,0,TN
+LR087,P. Srinivas Rao,Krishna Rao,Sample Village A,LR150,Satya Narayana M,Venkata Rao,Sample Village B,0,39.58,46.15,50.0,0,37.24,False,0,TN
+LR004,Venkata Rao,Rama Rao,Sample Village A,LR124,Venkata Rao,Subba Rao,Sample Village A,0,100.0,100.0,53.33,100,88.33,True,1,FP
+LR121,M. Venkata Rao,Subba Rao,Sample Village A,LR132,Krishna Reddy,Narayana Rao,Sample Village C,0,26.09,33.33,42.11,0,27.27,False,0,TN
+LR013,K. Rama Krishna,Rama Rao,Sample Village E,LR195,G. Shiva Kumar,Narayana Rao,Sample Village B,0,45.24,54.55,66.67,0,45.21,False,0,TN
+LR169,G. Krishna Reddy,Subba Rao,Sample Village A,LR170,Krishna Reddy G,Subba Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR009,K. Krishna Reddy,Subba Rao,Sample Village B,LR112,Satya Narayana,Subba Rao,Sample Village A,0,38.46,42.86,100.0,0,48.74,False,0,TN
+LR035,K. Shiva Kumar,Venkata Rao,Sample Village E,LR195,G. Shiva Kumar,Narayana Rao,Sample Village B,0,95.0,100.0,57.14,0,72.04,False,0,TN
+LR041,B. Venkata Rao,Subba Rao,Sample Village E,LR043,B. Venkat Rao,Subba Rao,Sample Village E,1,95.24,100.0,100.0,100,97.86,True,1,TP
+LR069,B. Satya Narayana,Krishna Rao,Sample Village A,LR100,Narayana Rao,Rama Rao,Sample Village E,0,72.0,66.67,58.82,0,57.11,False,0,TN
+LR149,M. Satya Narayana,Venkata Rao,Sample Village B,LR150,Satya Narayana M,Venkata Rao,Sample Village B,1,100.0,100.0,100.0,100,100.0,True,1,TP
+LR032,Satya Narayana,Subba Rao,Sample Village B,LR192,Satya Narayana,Narayana Rao,Sample Village D,0,100.0,100.0,42.11,0,70.53,False,0,TN
+LR141,M. Subba Rao,Krishna Rao,Sample Village A,LR144,Subba Rao,Krishna Rao,Sample Village A,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR085,P. Srinivasa Rao,Krishna Rao,Sample Village A,LR198,Ravi Kumar G,Krishna Rao,Sample Village B,0,34.78,40.0,100.0,0,46.65,False,0,TN
+LR172,Krishna Reddy,Subba Rao,Sample Village A,LR179,G. Narayan Rao,Krishna Rao,Sample Village A,0,34.78,50.0,55.56,100,52.04,False,0,TN
+LR025,K. Lakshmi Narayana,Rama Rao,Sample Village A,LR182,Subba Rao G,Subba Rao,Sample Village E,0,32.0,18.18,53.33,0,30.46,False,0,TN
+LR021,K. Subba Rao,Narayana Rao,Sample Village A,LR024,Subba Rao,Narayana Rao,Sample Village A,1,95.0,100.0,100.0,100,97.75,True,1,TP
+LR133,M. Rama Krishna,Subba Rao,Sample Village C,LR135,M. Ramakrishna,Subba Rao,Sample Village C,1,100.0,66.67,100.0,100,95.0,True,1,TP
+LR159,M. Ravikumar,Narayana Rao,Sample Village C,LR160,Ravi Kumar,Narayana Rao,Sample Village C,1,94.74,66.67,100.0,100,92.63,True,1,TP
+LR046,Srinivasa Rao B,Narayana Rao,Sample Village B,LR158,Ravi Kumar M,Narayana Rao,Sample Village C,0,34.78,40.0,100.0,0,46.65,False,0,TN
+LR053,B. Rama Krishna,Krishna Rao,Sample Village A,LR054,Rama Krishna B,Krishna Rao,Sample Village A,1,100.0,100.0,100.0,100,100.0,True,1,TP
