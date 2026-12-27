@@ -185,6 +185,79 @@ If probable matches exist, registration is blocked for further verification. Exi
 
 The Landowner Matching System demonstrates how NLP-based matching and human approval can reduce manual verification, identify probable duplicate records and prevent unchecked new entries while maintaining an auditable record of officer decisions.
 
+## Cloud Deployment
+
+The Landowner Matching System is deployed online using free-tier cloud services.
+
+### Live Application
+
+- [Landowner Matching System](https://landowner-matching-system.onrender.com)
+- [Python Matching API - Swagger Documentation](https://landowner-matching-api.onrender.com/docs)
+- [Python API Health Check](https://landowner-matching-api.onrender.com/health)
+- [Spring Boot Health Check](https://landowner-matching-system.onrender.com/api/health)
+
+Officer authentication is required to access the application.
+Login credentials are not included in this repository.
+
+### Hosting Architecture
+
+| Component | Hosting Platform |
+|---|---|
+| Frontend (HTML, CSS, JavaScript) | Render |
+| Java Spring Boot Backend | Render (Docker) |
+| Python FastAPI Matching Engine | Render |
+| MySQL Database | Filess.io |
+| Source Code | GitHub |
+
+### Cloud Workflow
+
+Officer Browser → Spring Boot → Python Matching API
+                             → MySQL Database
+
+Spring Boot serves the frontend, manages authentication,
+processes matching requests, and stores officer-approved
+record links and audit logs in the cloud database.
+
+### Live Functional Testing
+
+| Test | Result |
+|---|---|
+| Python API health check | PASS |
+| Spring Boot and database connectivity | PASS |
+| Frontend dashboard loading | PASS |
+| Search probable matches | PASS |
+| Approve a correct match | PASS |
+| Reject an incorrect match | PASS |
+| Verify approved links | PASS |
+| Verify audit history | PASS |
+| Block duplicate record registration | PASS |
+| Register a unique new record | PASS |
+
+**Total tests:** 10
+
+**Passed:** 10
+
+**Failed:** 0
+
+**Functional test pass rate:** 100%
+
+### Permanent Fix Verification
+
+- LR201: Duplicate name variation detected and registration blocked.
+- LR202: Unique landowner successfully registered.
+- Cloud database verification confirmed that only LR202 was inserted.
+
+### Deployment Limitations
+
+- Free-tier hosting may cause cold starts and slower responses.
+- Matching scores represent similarity, not confirmed ownership.
+- False-positive recommendations require officer review.
+- Database connections require encryption but do not verify server identity.
+- All landowner records and evaluation datasets are synthetic.
+- The application is a demonstration prototype, not a
+  production-certified government land records system.
+- Hosting costs remain zero provided free-tier limits are maintained.
+
 ## Developed By
 
 Venkata Balaji Reddy Busipalli
